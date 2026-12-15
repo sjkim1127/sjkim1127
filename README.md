@@ -6,7 +6,7 @@ I build tools that recover, analyze, and validate the behavior of compiled softw
 
 I maintain [Fission Systems](https://github.com/fission-systems), an ecosystem for binary analysis, decompiler evaluation, and experimental program semantics research. I contribute to upstream decompilers and binary analysis frameworks, with an emphasis on reproducible correctness evidence. I also build deterministic multimedia engines and agent-oriented developer tools in Rust.
 
-[LinkedIn](https://www.linkedin.com/in/sung-joo-kim-718a93303/) · [Open-source pull requests](https://github.com/pulls?q=is%3Apr+author%3Asjkim1127)
+[LinkedIn](https://www.linkedin.com/in/sjkim1127/) · [Open-source pull requests](https://github.com/pulls?q=is%3Apr+author%3Asjkim1127)
 
 ---
 

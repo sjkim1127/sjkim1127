@@ -80,7 +80,7 @@ Selected public contributions, grouped by upstream status. Some upstream PRs are
 
 - **[ANANKE](https://github.com/sjkim1127/ANANKE)** — experimental simulation game exploring determinism, fate, and emergent life trajectories.
 - **LISAthon-ADAPT 2026** — competed as team Fission, with an emphasis on reproducible offline analysis, statistical reasoning, and technical documentation.
-- **[Kymion](https://github.com/sjkim1127/Kymion)** and **[Reforge MCP](https://github.com/sjkim1127/reforge-mcp)** — exploratory Rust audio engineering and software migration prototypes, respectively.
+- **Archived research prototypes:** [Kymion](https://github.com/sjkim1127/Kymion) (Rust audio engineering) and [Reforge MCP](https://github.com/sjkim1127/reforge-mcp) (software migration). Both are preserved as historical experiments and are no longer under active development.
 
 ## Technical interests
 

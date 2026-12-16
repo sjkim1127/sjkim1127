@@ -47,6 +47,22 @@ Maintainer of [Fission Systems](https://github.com/fission-systems). I build bin
 
 <sub>Selected contributions; AI-assisted or automated work retains its original attribution in the linked PRs.</sub>
 
+## GitHub activity
+
+<p>
+  <a href="https://github.com/stats-organization/github-readme-stats-action"><img src="./profile/stats.svg" alt="GitHub statistics" height="165"></a>
+  <a href="https://github.com/stats-organization/github-readme-stats-action"><img src="./profile/top-langs.svg" alt="Top languages" height="165"></a>
+</p>
+
+<details>
+<summary>Detailed activity metrics</summary>
+
+[![GitHub activity metrics](./profile/metrics.svg)](https://github.com/lowlighter/metrics)
+
+</details>
+
+<sub>Cards are refreshed daily by GitHub Actions. Language distribution is repository-based, not a measure of skill.</sub>
+
 ## Research interests
 
 Decompiler correctness · Compiler IR · ABI and type recovery · SMT · Differential testing · Translation validation · Reproducible evaluation · Agent-oriented infrastructure

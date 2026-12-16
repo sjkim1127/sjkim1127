@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="90" viewBox="0 0 460 90" role="img" aria-label="GitHub activity metrics: pending">
+<rect x="1" y="1" width="458" height="88" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="18" y="32" font-family="system-ui,sans-serif" font-size="16" font-weight="600" fill="#24292f">GitHub activity metrics</text>
+<text x="18" y="57" font-family="system-ui,sans-serif" font-size="12" fill="#57606a">Awaiting METRICS_TOKEN configuration and first run.</text>
+</svg>

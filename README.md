@@ -54,14 +54,13 @@ Maintainer of [Fission Systems](https://github.com/fission-systems). I build bin
   <a href="https://github.com/stats-organization/github-readme-stats-action"><img src="./profile/top-langs.svg" alt="Top languages" height="165"></a>
 </p>
 
-<details>
-<summary>Detailed activity metrics</summary>
+### Detailed activity metrics
 
-[![GitHub activity metrics](./profile/metrics.svg)](https://github.com/lowlighter/metrics)
+[![GitHub contribution calendar](./profile/metrics.svg)](https://github.com/lowlighter/metrics)
 
-</details>
+[![Recent coding activity](./profile/habits.svg)](https://github.com/lowlighter/metrics)
 
-<sub>Cards are refreshed daily by GitHub Actions. Language distribution is repository-based, not a measure of skill.</sub>
+<sub>Cards are refreshed daily by GitHub Actions. Language distribution is repository-based, not a measure of skill. Coding activity is sampled from up to 100 recent public events.</sub>
 
 ## Research interests
 

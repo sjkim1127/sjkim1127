@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Sung Joo Kim&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 269, Total Commits  (last year) : 14245, Total PRs: 2324, Total Issues: 1481, Contributed to (last year): 52</desc>
+        <desc id="descId">Total Stars Earned: 255, Total Commits  (last year) : 14429, Total PRs: 2378, Total Issues: 1494, Contributed to (last year): 56</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 15.961719382067066;
+        stroke-dashoffset: 16.56432160756262;
       }
     }
   
@@ -158,7 +158,7 @@
         x="224.01"
         y="12.5"
         data-testid="stars"
-      >269</text>
+      >255</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
@@ -173,7 +173,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >14.2k</text>
+      >14.4k</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -188,7 +188,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >2.3k</text>
+      >2.4k</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -218,7 +218,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >52</text>
+      >56</text>
     </g>
   </g>
     </svg>

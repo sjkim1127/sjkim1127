@@ -14,7 +14,6 @@ Seoul · Open to open-source collaboration, research-oriented systems engineerin
 | [**Rust Motion**](https://github.com/rust-motion/rust-motion) | Programmatic video rendering without a browser | ![Stars](https://img.shields.io/github/stars/rust-motion/rust-motion?style=flat-square) |
 | [**Eon**](https://github.com/sjkim1127/Eon) | Rule-based calculation engine with CLI and MCP interfaces | ![Stars](https://img.shields.io/github/stars/sjkim1127/Eon?style=flat-square) |
 | [**FreshBench**](https://github.com/fission-systems/freshbench) | How close decompiler output is to the original source | [![Leaderboard](https://img.shields.io/badge/leaderboard-live-2563eb?style=flat-square)](https://bench.fission-systems.dev) |
-| [**VEIL**](https://github.com/sjkim1127/VEIL) | Human-readable document format designed for SIMD parsing | Early |
 
 ## Merged upstream
 
